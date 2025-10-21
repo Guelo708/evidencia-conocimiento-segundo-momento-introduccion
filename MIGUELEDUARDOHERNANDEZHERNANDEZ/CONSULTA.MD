@@ -29,3 +29,88 @@ Ventaja:
 Los frameworks imponen una estructura y una estética uniforme. Todos los elementos siguen las mismas reglas de diseño, lo que mejora la experiencia del usuario y la coherencia visual.
 Ejemplo:
 Un formulario diseñado con clases de Bootstrap tendrá el mismo estilo en todas las páginas, sin importar quién lo haya creado.
+
+### Pregunta 2: Bootstrap CSS - El Ecosistema Basado en Componentes
+
+* **2.1.** Describe la filosofía principal de **Bootstrap**, centrada en **componentes pre-diseñados** (component-based).
+
+La filosofía principal de Bootstrap se basa en el enfoque component-based, es decir, en el uso de componentes pre-diseñados que permiten construir interfaces web de forma rápida, coherente y responsiva.
+
+¿Qué significa “component-based”?
+En lugar de diseñar cada elemento desde cero, Bootstrap ofrece una biblioteca de componentes listos para usar, como:
+- Botones (btn)
+- Formularios (form-control)
+- Tarjetas (card)
+- Menús de navegación (navbar)
+- Alertas (alert)
+- Modales (modal)
+Cada componente incluye estilos, estructura HTML y comportamiento predefinido, lo que permite que los desarrolladores simplemente los integren y personalicen según sus necesidades.
+
+* **2.2.** Investiga en la documentación de Bootstrap y crea una lista con **10 clases** fundamentales. Incluye el nombre de la clase y una breve definición de lo que hace. (Ej: `.container` - Centra y ajusta el ancho del contenido). Procura que la lista incluya clases de layout (grid), componentes y utilidades.
+
+Layout (Grid y estructura)
+- 1. container
+Define un contenedor centrado con márgenes automáticos y ancho máximo adaptativo según el tamaño de pantalla.
+
+- 2. row
+Crea una fila dentro del sistema de grid. Se usa para agrupar columnas y alinear contenido horizontalmente.
+
+- 3. col
+Representa una columna flexible dentro de una fila. Se ajusta automáticamente al espacio disponible.
+
+Componentes
+
+- 4. btn
+ Clase base para botones. Aplica estilos generales como padding, borde y fuente.
+
+- 5. card
+Crea una tarjeta con sombra, borde y espacio interno. Ideal para mostrar contenido agrupado como noticias, perfiles o productos.
+
+- 6. navbar
+Estiliza una barra de navegación superior. Incluye soporte para menús, logotipos y enlaces responsivos.
+
+Utilidades
+
+- 7. text-center
+Centra el texto horizontalmente dentro de su contenedor.
+
+- 8. d-flex
+Aplica display: flex al elemento, permitiendo alineación y distribución flexible de contenido.
+
+- 9. mf-3
+Agrega margen superior (margin-top) de tamaño 3 (espaciado estándar). Bootstrap tiene clases como mt-1, mt-2, etc., para controlar espaciado.
+
+- 10. bg-light
+Aplica un fondo claro al elemento. Útil para secciones suaves o contrastes visuales.
+
+Estas clases  permiten construir desde la estructura base hasta los detalles visuales de tu sitio web.
+
+**2.3.** Basado en tu investigación, menciona dos **ventajas** y dos **desventajas** claras de usar Bootstrap en un proyecto.
+
+Ventajas de usar Bootstrap
+
+1. Desarrollo rápido y eficiente
+Bootstrap ofrece una amplia gama de componentes y clases listas para usar (botones, formularios, tarjetas, etc.), lo que permite construir interfaces funcionales en poco tiempo sin escribir mucho CSS desde cero.
+
+2. Diseño responsivo integrado
+El sistema de grid de Bootstrap facilita que tu sitio se adapte automáticamente a diferentes tamaños de pantalla (celulares, tabletas, computadoras), sin necesidad de crear múltiples versiones del diseño.
+
+Desventajas de usar Bootstrap
+
+1. Estilo genérico o repetitivo
+Muchos sitios que usan Bootstrap sin personalización terminan pareciéndose entre sí. Esto puede afectar la identidad visual si no se ajustan los estilos a la marca o al contexto local.
+
+2. Carga adicional de código
+Bootstrap incluye muchas clases y componentes que quizás no uses. Esto puede aumentar el tamaño de tu sitio y afectar el rendimiento si no se optimiza correctamente.
+
+
+
+
+ 
+
+
+
+
+
+
+ 
