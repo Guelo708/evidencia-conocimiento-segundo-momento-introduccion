@@ -103,10 +103,114 @@ Muchos sitios que usan Bootstrap sin personalización terminan pareciéndose ent
 2. Carga adicional de código
 Bootstrap incluye muchas clases y componentes que quizás no uses. Esto puede aumentar el tamaño de tu sitio y afectar el rendimiento si no se optimiza correctamente.
 
+**Pregunta 3: Tailwind CSS - El Enfoque "Utility-First"**
+* **3.1.** Describe la filosofía **"Utility-First"** (clases de utilidad) de **Tailwind CSS** y en qué se diferencia fundamentalmente del enfoque de Bootstrap.
+
+La filosofía "Utility-First" de Tailwind CSS se basa en el uso de clases pequeñas y específicas que aplican estilos directamente a los elementos HTML. En lugar de usar componentes predefinidos como en Bootstrap, Tailwind te da herramientas de bajo nivel para construir tu propio diseño desde cero, con total control.
+
+¿Qué significa “Utility-First”?
+
+Cada clase en Tailwind representa una única propiedad de estilo, como:
+
+- text-center → centra el texto
+- bg-blue-500 → fondo azul
+- p-4 → padding de 1 rem
+- rounded-lg → bordes redondeados grandes
+
+Estas clases se combinan directamente en el HTML para definir el diseño, sin necesidad de escribir CSS personalizado.
+
+Analogía: Pintar con pinceles individuales
+Imagina que estás pintando un mural.
+- Bootstrap te da plantillas completas: árboles, casas, personas ya dibujadas.
+- Tailwind te da pinceles y colores específicos: tú decides cómo pintar cada parte, con libertad total.
+
+Diferencias clave con Bootstrap
+
+Característica | Tailwind CSS (Utility-First)      | Bootstrap (Component-Based)
+
+Estilo         | Clases pequeñas y específicas     | Componentes grandes y predefinidos
+Personalización| Alta(todo se construye desde cero)| Limitada (requiere sobrescribir estilos)
+HTML           | Más largo pero más explícito      | Más limpio pero menos flexible
+Curva apre/je  | Más técnica,require conocer las clases | Más amigable para principiantes 
+
+Tailwind es ideal si quieres un diseño único y control total, mientras que Bootstrap es mejor para prototipos rápidos y consistencia sin esfuerzo.
+
+* **3.2.** Investiga en la documentación de Tailwind y crea una lista con **10 clases** de utilidad. Incluye el nombre de la clase y el estilo CSS que aplica. (Ej: `.text-center` - Aplica `text-align: center;`). Procura que la lista incluya clases para manejo de colores, espaciado, tipografía y flexbox.
+
+Aquí hay una lista clara y actualizada de 10 clases de utilidad de Tailwind CSS, organizadas por categorías clave: colores, espaciado, tipografía y flexbox, con su equivalente en CSS para facilitar la comprensión:
+
+Colores
+
+- 1. bg-blue-500
+- Aplica background-color: #3B82F6;
+→ Fondo azul medio, útil para botones o secciones destacadas.
+
+- 2. text-gray-700
+- Aplica color: #374151;
+→ Color de texto gris oscuro, ideal para buena legibilidad.
+
+Espaciado
+
+- 3. p-4
+- Aplica padding: 1rem;
+→ Espaciado interno uniforme en todos los lados.
+
+- 4. mt-6
+- Aplica margin-top: 1.5rem;
+→ Margen superior para separar elementos verticalmente.
+
+Tipografia
+
+- 5. text-xl
+- Aplica font-size: 1.25rem;
+→ Texto grande, ideal para títulos secundarios.
+
+- 6. font-bold
+- Aplica font-weight: 700;
+→ Texto en negrita para resaltar contenido importante.
+
+Flexbox
+
+- 7.  flex 
+- Aplica display: flex;
+→ Convierte el contenedor en un flexbox.
+
+- 8. items-center
+Aplica align-items: center;
+→ Centra verticalmente los elementos dentro de un flexbox.
+
+- 9. justify-between
+Aplica justify-content: space-between;
+→ Distribuye los elementos con espacio entre ellos.
+
+Utilidad general
+
+- 10. rounded-lg
+Aplica border-radius: 0.5rem;
+→ Bordes redondeados grandes, útil para tarjetas o botones.
+
+Estas clases  permiten construir interfaces visuales precisas y responsivas directamente desde el HTML.
+
+* **3.3.** Basado en tu investigación, menciona dos **ventajas** y dos **desventajas** claras de usar Tailwind CSS en un proyecto.
+
+Ventajas de usar Tailwind CSS
+1. Alta personalización sin escribir CSS
+Tailwind permite aplicar estilos directamente en el HTML usando clases utilitarias como bg-green-500, p-4, rounded-lg, etc. Esto te da control total sobre el diseño sin necesidad de crear archivos CSS personalizados.
+2. Diseño responsivo granular
+Puedes adaptar cada elemento a diferentes tamaños de pantalla usando clases como md:text-xl, lg:p-6, etc., lo que facilita crear interfaces móviles y accesibles con precisión.
+
+ Desventajas de usar Tailwind CSS
+1. HTML más largo y difícil de leer
+Al aplicar muchas clases directamente en el HTML, los elementos pueden volverse visualmente densos y difíciles de mantener, especialmente en proyectos grandes.
+2. Curva de aprendizaje técnica
+Aunque es poderoso, Tailwind requiere memorizar muchas clases utilitarias y entender bien cómo se combinan. Esto puede ser desafiante para principiantes o equipos sin experiencia previa.
 
 
 
- 
+
+
+
+
 
 
 
