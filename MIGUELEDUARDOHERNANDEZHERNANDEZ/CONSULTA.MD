@@ -205,6 +205,113 @@ Al aplicar muchas clases directamente en el HTML, los elementos pueden volverse 
 2. Curva de aprendizaje técnica
 Aunque es poderoso, Tailwind requiere memorizar muchas clases utilitarias y entender bien cómo se combinan. Esto puede ser desafiante para principiantes o equipos sin experiencia previa.
 
+### Pregunta 4: BEM - Organizando CSS Puro
+**4.1.** ¿Qué es la metodología **BEM** (Block, Element, Modifier)? Explica con tus propias palabras qué representa cada una de sus partes (Bloque, Elemento y Modificador).
+
+La metodología BEM (Block, Element, Modifier) es una forma estructurada de escribir y organizar CSS que facilita la claridad, reutilización y mantenimiento del código, especialmente en proyectos grandes o colaborativos.
+
+Que representa cada parte de BEM
+
+1. Bloque (Block)
+Es la unidad principal o independiente de la interfaz. Representa un componente completo que tiene sentido por sí solo.
+Ejemplo: menu, card, form, button
+Función: Define el contexto general del componente.
+
+2. Elemento (Element)
+Es una parte interna del bloque que no tiene sentido por sí sola. Depende del bloque para existir.
+Ejemplo: menu__item, card__title, form__input
+Función: Representa subcomponentes funcionales dentro del bloque.
+
+3. Modificador (Modifier)
+Es una variación del bloque o del elemento. Cambia su apariencia, estado o comportamiento sin alterar su estructura base.
+Ejemplo: button--primary, card__title--highlighted, form__input--error
+Función: Permite personalizar estilos sin duplicar código.
+
+Analogía: Una caja de herramientas
+- Bloque: La caja completa (ej. toolbox)
+- Elemento: Compartimentos dentro de la caja (toolbox__drawer, toolbox__handle)
+- Modificador: Caja con ruedas (toolbox--mobile) o con candado (toolbox--locked)
+
+Esta metodología ayuda a mantener el CSS modular, legible y escalable.
+
+* **4.2.** ¿Qué problema clave viene a solucionar BEM en el desarrollo con CSS puro? ¿Cómo ayuda a prevenir colisiones de estilos y a hacer el código más mantenible? 
+
+La metodología BEM (Block, Element, Modifier) resuelve uno de los problemas más comunes en el desarrollo con CSS puro: la colisión de estilos y la dificultad para mantener el código a medida que el proyecto crece.
+
+Colisiones de estilos
+En CSS tradicional, es común que diferentes reglas afecten los mismos elementos sin querer, especialmente cuando se usan nombres de clases genéricos como .header, .title o .button. Esto puede causar efectos inesperados y errores difíciles de rastrear.
+
+¿Cómo ayuda BEM?
+1. Evita colisiones de estilos
+BEM usa nombres de clases únicos y estructurados jerárquicamente, como card__title--highlighted. Esto reduce el riesgo de que un estilo afecte a otro componente por accidente, ya que cada clase está claramente asociada a su bloque y contexto.
+2. Mejora la mantenibilidad
+Gracias a su estructura clara y predecible, BEM facilita:
+- Leer y entender rápidamente qué hace cada clase.
+- Modificar estilos sin temor a romper otras partes del sitio.
+- Trabajar en equipo sin sobrescribir estilos ajenos.
+
+* **4.3.** Muestra un ejemplo de código HTML y CSS para un componente de "tarjeta de producto" (`product-card`) utilizando la sintaxis BEM. El bloque debe tener elementos como un título, una imagen y un botón, y el botón debe tener un modificador para un estado primario (ej. `product-card__button--primary`).
+
+HTML CON BEM
+
+<div class="product-card">
+  <img src="producto.jpg" alt="Imagen del producto" class="product-card__image">
+  <h2 class="product-card__title">Filtro de Agua Comunitario</h2>
+  <button class="product-card__button product-card__button--primary">
+    Ver Detalles
+  </button>
+</div>
+
+CSS con BEM
+
+/* Bloque principal */
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 300px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+/* Elemento: imagen */
+.product-card__image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* Elemento: título */
+.product-card__title {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* Elemento: botón base */
+.product-card__button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Modificador: botón primario */
+.product-card__button--primary {
+  background-color: #2e7d32;
+  color: white;
+}
+
+Resultado esperado
+Una tarjeta visualmente clara con:
+- Una imagen del producto
+- Un título descriptivo
+- Un botón verde con estilo primario
+
+
+
 
 
 
