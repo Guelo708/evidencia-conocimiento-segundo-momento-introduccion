@@ -449,6 +449,60 @@ Si decides usar ambos:
 - Usa metodologías como BEM para evitar colisiones.
 - Considera usar solo uno de los frameworks y complementarlo con tu propio CSS para mantener el proyecto liviano y claro.
 
+### Pregunta 6: Comparación y Veredicto Final
+
+* **6.1.** Crea una comparativa simple que resuma las diferencias clave entre Bootstrap, Tailwind CSS y una metodología como BEM para CSS puro. Considera al menos los siguientes criterios: **Curva de Aprendizaje**, **Nivel de Personalización**, **"Limpieza" del HTML** y **Velocidad de prototipado**. Nota: para ver la tabla comparativa se debe utilizar el comando Ctrl + Shift + V (se activa una vista previa para ver la tabla comparativa renderizada)
+
+
+| Criterio               | Bootstrap                                           | Tailwind CSS                                        | BEM (CSS puro)                                      |
+|------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
+| Curva de Aprendizaje   | Baja: fácil de empezar con componentes predefinidos | Media: requiere aprender clases utilitarias        | Alta: exige entender y aplicar la metodología      |
+| Personalización        | Media: limitado por componentes predefinidos       | Alta: control total desde el HTML                  | Muy alta: estilos definidos completamente por ti   |
+| "Limpieza" del HTML    | Alta: HTML limpio con clases semánticas            | Baja: muchas clases utilitarias en el HTML         | Alta: clases estructuradas y semánticas            |
+| Prototipado Rápido     | Muy alta: componentes listos para usar             | Alta: rápido una vez dominado                      | Media: requiere escribir más CSS desde cero        |
+
+ Veredicto Final
+- Bootstrap es ideal para quienes buscan rapidez y facilidad sin preocuparse demasiado por personalización extrema.
+- Tailwind CSS ofrece gran flexibilidad y control, pero a costa de una sintaxis más cargada y una curva de aprendizaje más pronunciada.
+- BEM es excelente para proyectos grandes que requieren escalabilidad y orden, aunque demanda más tiempo y disciplina.
+
+* **6.2.** ¿En qué tipo de proyecto recomendarías usar **Bootstrap**? ¿En cuál **Tailwind CSS**? ¿Y en cuál optarías por **CSS Puro + BEM**? Justifica tu respuesta basándote en las fortalezas y debilidades de cada enfoque.
+
+🟦 Bootstrap
+Ideal para: Proyectos rápidos, institucionales o con necesidades comunes de UI.
+Ejemplos:
+- Sitios corporativos simples
+- Landing pages de productos
+- Paneles administrativos (dashboards)
+- Prototipos funcionales para validación rápida
+Justificación:
+-  Fortalezas: Componentes listos para usar, documentación extensa, buena compatibilidad entre navegadores.
+-  Debilidades: Personalización limitada sin sobrescribir estilos, diseño algo genérico si no se modifica.
+Recomendación: Úsalo cuando el tiempo apremia y no se requiere una identidad visual muy diferenciada.
+
+🟩 Tailwind CSS
+Ideal para: Proyectos con diseño personalizado, enfoque moderno y control granular.
+Ejemplos:
+- Aplicaciones web con UI única
+- Sitios educativos interactivos
+- Proyectos donde el diseño debe adaptarse a múltiples dispositivos y estilos
+Justificación:
+-  Fortalezas: Altísima personalización, estilos reutilizables, integración con frameworks modernos (React, Vue).
+-  Debilidades: HTML más cargado, curva de aprendizaje inicial por la cantidad de clases utilitarias.
+Recomendación: Perfecto cuando se busca flexibilidad visual y se tiene control sobre el diseño desde el código.
+
+🧱 CSS Puro + BEM
+Ideal para: Proyectos grandes, escalables y mantenibles a largo plazo.
+Ejemplos:
+- Sistemas de diseño para organizaciones
+- Aplicaciones con múltiples módulos y equipos de desarrollo
+- Sitios donde la semántica y la estructura del CSS son clave
+Justificación:
+-  Fortalezas: Organización clara, estilos reutilizables, excelente para trabajo colaborativo.
+-  Debilidades: Requiere más tiempo para escribir y mantener, curva de aprendizaje más alta.
+Recomendación: Úsalo cuando la prioridad es la escalabilidad, la claridad estructural y el control total del CSS.
+
+
 
 
 
